@@ -1,0 +1,2 @@
+# NerdZx
+A Minecraft Server
